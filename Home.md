@@ -5,5 +5,5 @@ Welcome to the microprofile-jwt-auth wiki!
 * [Snapshot Builds](https://ci.eclipse.org/microprofile/job/JWT-Auth-maven-snapshots/)
 
 # Eclipse Repositories
-[Prerelease Repository](https://repo.eclipse.org/content/repositories/microprofile-releases/)
-[Snapshot Repository](https://repo.eclipse.org/content/repositories/microprofile-snapshots/)
+* [Prerelease Repository](https://repo.eclipse.org/content/repositories/microprofile-releases/)
+* [Snapshot Repository](https://repo.eclipse.org/content/repositories/microprofile-snapshots/)
